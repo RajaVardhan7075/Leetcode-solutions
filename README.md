@@ -14,8 +14,8 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 
 | # | Problem | Difficulty | Concept | Time | Space |
 |---|---|---|---|---|---|
-| 1 | [Two Sum](./Two-Sum/) | 🟢 Easy | Hash Map | O(n) avg | O(n) |
-| 217 | [Contains Duplicate](./Contains-Duplicate/) | 🟢 Easy | Hash Set | O(n) avg | O(n) |
+| 1 | [Two Sum](./Two-Sum) | 🟢 Easy | Hash Map | O(n) avg | O(n) |
+| 217 | [Contains Duplicate](./Contains-Duplicate) | 🟢 Easy | Hash Set | O(n) avg | O(n) |
 
 ## 📈 Progress
 
