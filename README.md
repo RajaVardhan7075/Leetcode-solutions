@@ -19,6 +19,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 242 | [Valid Anagram](./Easy/Valid-Anagram/) | 🟢 Easy | Hash Map | O(n) avg | O(k) |
 | 1480 | [Running Sum of 1d Array](./Easy/Running-Sum-of-1d-Array/) | 🟢 Easy | Array | O(n) | O(1) |
 | 136 | [Single Number](./Easy/Single-Number/) | 🟢 Easy | Hash Map | O(n) avg | O(n) |
+| 349 | [Intersection of Two Arrays](./Easy/Intersection-of-Two-Arrays/) | 🟢 Easy | Hash Set | O(n + m) avg | O(n + m) |
 
 ## 📈 Progress
 
