@@ -12,15 +12,16 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 
 ## 📝 LeetCode Solutions
 
-| # | Problem | Difficulty | Concept | Time | Space |
-|---|---|---|---|---|---|
-| 1 | [Two Sum](./Easy/Two-Sum/) | 🟢 Easy | Hash Map | O(n) avg | O(n) |
-| 217 | [Contains Duplicate](./Easy/Contains-Duplicate/) | 🟢 Easy | Hash Set | O(n) avg | O(n) |
-| 242 | [Valid Anagram](./Easy/Valid-Anagram/) | 🟢 Easy | Hash Map | O(n) avg | O(k) |
-| 1480 | [Running Sum of 1d Array](./Easy/Running-Sum-of-1d-Array/) | 🟢 Easy | Array | O(n) | O(1) |
-| 136 | [Single Number](./Easy/Single-Number/) | 🟢 Easy | Hash Map | O(n) avg | O(n) |
-| 349 | [Intersection of Two Arrays](./Easy/Intersection-of-Two-Arrays/) | 🟢 Easy | Hash Set | O(n + m) avg | O(n + m) |
-| 350 | [Intersection of Two Arrays II](./Easy/Intersection-of-Two-Arrays-II/) | 🟢 Easy | Hash Map + Frequency | O(n + m) avg | O(n) |
+| Seq. | # | Problem | Difficulty | Concept | Time | Space |
+|1|---|---|---|---|---|---|
+|2| 1 | [Two Sum](./Easy/Two-Sum/) | 🟢 Easy | Hash Map | O(n) avg | O(n) |
+|3| 217 | [Contains Duplicate](./Easy/Contains-Duplicate/) | 🟢 Easy | Hash Set | O(n) avg | O(n) |
+|4| 242 | [Valid Anagram](./Easy/Valid-Anagram/) | 🟢 Easy | Hash Map | O(n) avg | O(k) |
+|5| 1480 | [Running Sum of 1d Array](./Easy/Running-Sum-of-1d-Array/) | 🟢 Easy | Array | O(n) | O(1) |
+|6| 136 | [Single Number](./Easy/Single-Number/) | 🟢 Easy | Hash Map | O(n) avg | O(n) |
+|7| 349 | [Intersection of Two Arrays](./Easy/Intersection-of-Two-Arrays/) | 🟢 Easy | Hash Set | O(n + m) avg | O(n + m) |
+|8| 350 | [Intersection of Two Arrays II](./Easy/Intersection-of-Two-Arrays-II/) | 🟢 Easy | Hash Map + Frequency | O(n + m) avg | O(n) |
+|9| 169 | [Majority Element](./Easy/Majority-Element/) | 🟢 Easy | Hash Map + Frequency | O(n) avg | O(n) |
 
 ## 📈 Progress
 
