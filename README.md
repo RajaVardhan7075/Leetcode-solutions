@@ -17,7 +17,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 1 | 1 | [Two Sum](./Easy/Two-Sum/) | 🟢 Easy | Hash Map | O(n) avg | O(n) |
 | 2 | 217 | [Contains Duplicate](./Easy/Contains-Duplicate/) | 🟢 Easy | Hash Set | O(n) avg | O(n) |
 | 3 | 242 | [Valid Anagram](./Easy/Valid-Anagram/) | 🟢 Easy | Hash Map | O(n) avg | O(k) |
-| 4 | 1480 | [Running Sum of 1D Array](./Easy/Running-Sum-of-1D-Array/) | 🟢 Easy | Array | O(n) | O(1) |
+| 4 | 1480 | [Running Sum of 1D Array](./Easy/Running-Sum-of-1d-Array/) | 🟢 Easy | Array | O(n) | O(1) |
 | 5 | 136 | [Single Number](./Easy/Single-Number/) | 🟢 Easy | Hash Map | O(n) avg | O(n) |
 | 6 | 349 | [Intersection of Two Arrays](./Easy/Intersection-of-Two-Arrays/) | 🟢 Easy | Hash Set | O(n + m) avg | O(n + m) |
 | 7 | 350 | [Intersection of Two Arrays II](./Easy/Intersection-of-Two-Arrays-II/) | 🟢 Easy | Hash Map + Frequency | O(n + m) avg | O(n) |
