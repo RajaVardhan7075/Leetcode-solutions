@@ -23,6 +23,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 7 | 350 | [Intersection of Two Arrays II](./Easy/Intersection-of-Two-Arrays-II/) | 🟢 Easy | Hash Map + Frequency | O(n + m) avg | O(n) |
 | 8 | 169 | [Majority Element](./Easy/Majority-Element/) | 🟢 Easy | Hash Map + Frequency | O(n) avg | O(n) |
 | 9 | 387 | [First Unique Character in a String](./Easy/First-Unique-Character-in-a-String/) | 🟢 Easy | Hash Map + Frequency | O(n) avg | O(k) |
+| 10 | 205 | [Isomorphic Strings](./Easy/Isomorphic-Strings/) | 🟢 Easy | Hash Map + Mapping | O(n) avg | O(k) |
 
 ## 📈 Progress
 
