@@ -25,6 +25,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 9 | 387 | [First Unique Character in a String](./Easy/First-Unique-Character-in-a-String/) | 🟢 Easy | Hash Map + Frequency | O(n) avg | O(k) |
 | 10 | 205 | [Isomorphic Strings](./Easy/Isomorphic-Strings/) | 🟢 Easy | Hash Map + Mapping | O(n) avg | O(k) |
 | 11 | 202 | [Happy Number](./Easy/Happy-Number/) | 🟢 Easy | Hash Set + Digit Manipulation | O(log n) | O(k) |
+| 12 | 1470 | [Shuffle the Array](./Easy/Shuffle-the-Array/) | 🟢 Easy | Array | O(n) | O(n) |
 
 ## 📈 Progress
 
