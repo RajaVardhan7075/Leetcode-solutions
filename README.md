@@ -27,6 +27,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 11 | 202 | [Happy Number](./Easy/Happy-Number/) | 🟢 Easy | Hash Set + Digit Manipulation | O(log n) | O(k) |
 | 12 | 1470 | [Shuffle the Array](./Easy/Shuffle-the-Array/) | 🟢 Easy | Array | O(n) | O(n) |
 | 13 | 1431 | [Kids With the Greatest Number of Candies](./Easy/Kids-With-the-Greatest-Number-of-Candies/) | 🟢 Easy | Array | O(n) | O(n) |
+| 14 | 1920 | [Build Array from Permutation](./Easy/Build-Array-from-Permutation/) | 🟢 Easy | Array | O(n) | O(n) |
 
 ## 📈 Progress
 
