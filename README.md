@@ -28,6 +28,8 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 12 | 1470 | [Shuffle the Array](./Easy/Shuffle-the-Array/) | 🟢 Easy | Array | O(n) | O(n) |
 | 13 | 1431 | [Kids With the Greatest Number of Candies](./Easy/Kids-With-the-Greatest-Number-of-Candies/) | 🟢 Easy | Array | O(n) | O(n) |
 | 14 | 1920 | [Build Array from Permutation](./Easy/Build-Array-from-Permutation/) | 🟢 Easy | Array | O(n) | O(n) |
+| 15 | 2011 | [Final Value of Variable After Performing Operations](./Easy/Final-Value-of-Variable-After-Performing-Operations/) | 🟢 Easy | Array | O(n) | O(1) |
+| 16 | 1295 | [Find Numbers with Even Number of Digits](./Easy/Find-Numbers-with-Even-Number-of-Digits/) | 🟢 Easy | Array + Digit Manipulation | O(n × d) | O(1) |
 
 ## 📈 Progress
 
