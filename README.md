@@ -12,6 +12,8 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 
 ## 📝 LeetCode Solutions
 
+## 🟢 Easy Problems
+
 | Seq. | # | Problem | Difficulty | Concept | Time | Space |
 |---:|---:|---|---|---|---|---|
 | 1 | 1 | [Two Sum](./Easy/Two-Sum/) | 🟢 Easy | Hash Map | O(n) avg | O(n) |
@@ -30,6 +32,14 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 14 | 1920 | [Build Array from Permutation](./Easy/Build-Array-from-Permutation/) | 🟢 Easy | Array | O(n) | O(n) |
 | 15 | 2011 | [Final Value of Variable After Performing Operations](./Easy/Final-Value-of-Variable-After-Performing-Operations/) | 🟢 Easy | Array | O(n) | O(1) |
 | 16 | 1295 | [Find Numbers with Even Number of Digits](./Easy/Find-Numbers-with-Even-Number-of-Digits/) | 🟢 Easy | Array + Digit Manipulation | O(n × d) | O(1) |
+| 17 | 1672 | [Richest Customer Wealth](./Easy/Richest-Customer-Wealth/) | 🟢 Easy | Array | O(n × m) | O(1) |
+| 18 | 344 | [Reverse String](./Easy/Reverse-String/) | 🟢 Easy | Array / String | O(n) | O(1) |
+
+## 🟡 Medium Problems
+
+| # | LeetCode | Problem | Difficulty | Concept | Time | Space |
+|---|----------|---------|------------|---------|------|-------|
+| 1 | 189 | [Rotate Array](./Medium/Rotate-Array/) | 🟡 Medium | Array | O(n) | O(1) |
 
 ## 📈 Progress
 
