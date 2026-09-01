@@ -34,6 +34,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 16 | 1295 | [Find Numbers with Even Number of Digits](./Easy/Find-Numbers-with-Even-Number-of-Digits/) | 🟢 Easy | Array + Digit Manipulation | O(n × d) | O(1) |
 | 17 | 1672 | [Richest Customer Wealth](./Easy/Richest-Customer-Wealth/) | 🟢 Easy | Array | O(n × m) | O(1) |
 | 18 | 344 | [Reverse String](./Easy/Reverse-String/) | 🟢 Easy | Array / String | O(n) | O(1) |
+| 19 | 1299 | [Replace Elements with Greatest Element on Right Side](./Easy/Replace-Elements-with-Greatest-Element-on-Right-Side/) | 🟢 Easy | Array | O(n) | O(1) |
 
 ## 🟡 Medium Problems
 
