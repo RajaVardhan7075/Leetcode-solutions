@@ -40,6 +40,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | # | LeetCode | Problem | Difficulty | Concept | Time | Space |
 |---|----------|---------|------------|---------|------|-------|
 | 1 | 189 | [Rotate Array](./Medium/Rotate-Array/) | 🟡 Medium | Array | O(n) | O(1) |
+| 2 | 151 | [Reverse Words in a String](./Medium/Reverse-Words-in-a-String/) | 🟡 Medium | String | O(n) | O(n) |
 
 ## 📈 Progress
 
