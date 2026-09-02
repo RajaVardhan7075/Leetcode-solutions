@@ -49,6 +49,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | Seq. | LeetCode | Problem | Concept | Time | Space |
 |---|---|---|---|---|---|
 | 1 | [#1929-Concatenation-of-Array](./Quest/DSA/Concatenation-of-Array/) | Concatenation of Array | Array | O(n) | O(n) |
+| 2 | [#1470-Shuffle-the-Array](./Quest/DSA/Shuffle-the-Array/) | Shuffle the Array | Array | O(n) | O(n) |
 
 ## 📈 Progress
 
