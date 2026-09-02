@@ -35,13 +35,20 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 17 | 1672 | [Richest Customer Wealth](./Easy/Richest-Customer-Wealth/) | 🟢 Easy | Array | O(n × m) | O(1) |
 | 18 | 344 | [Reverse String](./Easy/Reverse-String/) | 🟢 Easy | Array / String | O(n) | O(1) |
 | 19 | 1299 | [Replace Elements with Greatest Element on Right Side](./Easy/Replace-Elements-with-Greatest-Element-on-Right-Side/) | 🟢 Easy | Array | O(n) | O(1) |
+| 20 | 1929 | [Concatenation-of-Array](./Easy/Concatenation-of-Array/) | 🟢 Easy | Array | O(n) | O(n) |
 
 ## 🟡 Medium Problems
 
-| # | LeetCode | Problem | Difficulty | Concept | Time | Space |
+| Seq. | # | Problem | Difficulty | Concept | Time | Space |
 |---|----------|---------|------------|---------|------|-------|
 | 1 | 189 | [Rotate Array](./Medium/Rotate-Array/) | 🟡 Medium | Array | O(n) | O(1) |
 | 2 | 151 | [Reverse Words in a String](./Medium/Reverse-Words-in-a-String/) | 🟡 Medium | String | O(n) | O(n) |
+
+## 🧩 Quest
+
+| Seq. | LeetCode | Problem | Concept | Time | Space |
+|---|---|---|---|---|---|
+| 1 | [#1929-Concatenation-of-Array](./Quest/DSA/Concatenation-of-Array/) | Concatenation of Array | Array | O(n) | O(n) |
 
 ## 📈 Progress
 
