@@ -36,6 +36,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 18 | 344 | [Reverse String](./Easy/Reverse-String/) | 🟢 Easy | Array / String | O(n) | O(1) |
 | 19 | 1299 | [Replace Elements with Greatest Element on Right Side](./Easy/Replace-Elements-with-Greatest-Element-on-Right-Side/) | 🟢 Easy | Array | O(n) | O(1) |
 | 20 | 1929 | [Concatenation-of-Array](./Easy/Concatenation-of-Array/) | 🟢 Easy | Array | O(n) | O(n) |
+| 21 | 485 | [Max-Consecutive-Ones](./Easy/Max-Consecutive-Ones/) | 🟢 Easy | Array | O(n) | O(1) |
 
 ## 🟡 Medium Problems
 
@@ -50,6 +51,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 |---|---|---|---|---|---|
 | 1 | [#1929-Concatenation-of-Array](./Quest/DSA/Concatenation-of-Array/) | Concatenation of Array | Array | O(n) | O(n) |
 | 2 | [#1470-Shuffle-the-Array](./Quest/DSA/Shuffle-the-Array/) | Shuffle the Array | Array | O(n) | O(n) |
+| 3 | [#485-Max-Consecutive-Ones](./Quest/DSA/Max-Consecutive-Ones/) | Array | O(n) | O(1) |
 
 ## 📈 Progress
 
