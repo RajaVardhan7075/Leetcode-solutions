@@ -37,6 +37,8 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 19 | 1299 | [Replace Elements with Greatest Element on Right Side](./Easy/Replace-Elements-with-Greatest-Element-on-Right-Side/) | 🟢 Easy | Array | O(n) | O(1) |
 | 20 | 1929 | [Concatenation-of-Array](./Easy/Concatenation-of-Array/) | 🟢 Easy | Array | O(n) | O(n) |
 | 21 | 485 | [Max-Consecutive-Ones](./Easy/Max-Consecutive-Ones/) | 🟢 Easy | Array | O(n) | O(1) |
+| 22 | 88 | [Merge-Sorted-Array](./Easy/Merge-Sorted-Array/) | 🟢 Easy | Array | O((m+n) log(m+n)) | O(m+n) |
+| 23 | 121 | [Best-Time-to-Buy-and-Sell-Stock](./Easy/Best-Time-to-Buy-and-Sell-Stock/) | 🟢 Easy | Array | O(n) | O(1) |
 
 ## 🟡 Medium Problems
 
