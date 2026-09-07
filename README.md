@@ -41,6 +41,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 23 | 121 | [Best-Time-to-Buy-and-Sell-Stock](./Easy/Best-Time-to-Buy-and-Sell-Stock/) | 🟢 Easy | Array | O(n) | O(1) |
 | 24 | 645 | [Set-Mismatch](./Easy/Set-Mismatch/) | 🟢 Easy | Array | O(n) | O(n) |
 | 25 | 1365 | [How-Many-Numbers-Are-Smaller-Than-the-Current-Number](./Easy/How-Many-Numbers-Are-Smaller-Than-the-Current-Number/) | 🟢 Easy | Array | O(n²) | O(n) |
+| 26 | 448 | [Find-All-Numbers-Disappeared-in-an-Array](./Easy/Find-All-Numbers-Disappeared-in-an-Array/) | 🟢 Easy | Array | O(n) | O(n) |
 
 ## 🟡 Medium Problems
 
@@ -59,6 +60,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 3 | [#485-Max-Consecutive-Ones](./Quest/DSA/Max-Consecutive-Ones/) | Max Consecutive Ones | Array | O(n) | O(1) |
 | 4 | [#645-Set-Mismatch](./Quest/DSA/Set-Mismatch/) | Set Mismatch | Array II | O(n) | O(n) |
 | 5 | [#1365-How-Many-Numbers-Are-Smaller-Than-the-Current-Number](./Quest/DSA/How-Many-Numbers-Are-Smaller-Than-the-Current-Number/) | How Many Numbers Are Smaller Than the Current Number | Array II | O(n²) | O(n) |
+| 6 | [#448-Find-All-Numbers-Disappeared-in-an-Array](./Quest/DSA/Find-All-Numbers-Disappeared-in-an-Array/) | Find All Numbers Disappeared in an Array | Array II | O(n) | O(n) |
 
 ## 📈 Progress
 
