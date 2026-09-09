@@ -43,6 +43,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 25 | 1365 | [How-Many-Numbers-Are-Smaller-Than-the-Current-Number](./Easy/How-Many-Numbers-Are-Smaller-Than-the-Current-Number/) | 🟢 Easy | Array | O(n²) | O(n) |
 | 26 | 448 | [Find-All-Numbers-Disappeared-in-an-Array](./Easy/Find-All-Numbers-Disappeared-in-an-Array/) | 🟢 Easy | Array | O(n) | O(n) |
 | 27 | 268 | [Missing-Number](./Easy/Missing-Number/) | 🟢 Easy | Hash Set | O(n) | O(n) |
+| 28 | 283 | [Move-Zeroes](./Easy/Move-Zeroes/) | 🟢 Easy | Array | O(n) | O(1) |
 
 ## 🟡 Medium Problems
 
