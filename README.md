@@ -44,6 +44,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 26 | 448 | [Find-All-Numbers-Disappeared-in-an-Array](./Easy/Find-All-Numbers-Disappeared-in-an-Array/) | 🟢 Easy | Array | O(n) | O(n) |
 | 27 | 268 | [Missing-Number](./Easy/Missing-Number/) | 🟢 Easy | Hash Set | O(n) | O(n) |
 | 28 | 283 | [Move-Zeroes](./Easy/Move-Zeroes/) | 🟢 Easy | Array | O(n) | O(1) |
+| 29 | 977 | [Squares-of-a-Sorted-Array](./Easy/Squares-of-a-Sorted-Array/) | 🟢 Easy | Array | O(n log n) | O(1) |
 
 ## 🟡 Medium Problems
 
