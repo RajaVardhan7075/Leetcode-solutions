@@ -45,6 +45,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 27 | 268 | [Missing-Number](./Easy/Missing-Number/) | 🟢 Easy | Hash Set | O(n) | O(n) |
 | 28 | 283 | [Move-Zeroes](./Easy/Move-Zeroes/) | 🟢 Easy | Array | O(n) | O(1) |
 | 29 | 977 | [Squares-of-a-Sorted-Array](./Easy/Squares-of-a-Sorted-Array/) | 🟢 Easy | Array | O(n log n) | O(1) |
+| 30 | 66 | [Plus-One](./Easy/Plus-One/) | 🟢 Easy | Array | O(n) | O(1) |
 
 ## 🟡 Medium Problems
 
