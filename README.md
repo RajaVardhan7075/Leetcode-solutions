@@ -47,6 +47,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 29 | 977 | [Squares-of-a-Sorted-Array](./Easy/Squares-of-a-Sorted-Array/) | 🟢 Easy | Array | O(n log n) | O(1) |
 | 30 | 66 | [Plus-One](./Easy/Plus-One/) | 🟢 Easy | Array | O(n) | O(1) |
 | 31 | 70 | [Climbing-Stairs](./Easy/Climbing-Stairs/) | 🟢 Easy | Dynamic Programming | O(n) | O(1) |
+| 32 | 69 | [Sqrt-x](./Easy/Sqrt-x/) | 🟢 Easy | Math | O(√n) | O(1) |
 
 ## 🟡 Medium Problems
 
