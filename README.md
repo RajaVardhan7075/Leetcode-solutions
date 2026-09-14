@@ -48,6 +48,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 30 | 66 | [Plus-One](./Easy/Plus-One/) | 🟢 Easy | Array | O(n) | O(1) |
 | 31 | 70 | [Climbing-Stairs](./Easy/Climbing-Stairs/) | 🟢 Easy | Dynamic Programming | O(n) | O(1) |
 | 32 | 69 | [Sqrt-x](./Easy/Sqrt-x/) | 🟢 Easy | Math | O(√n) | O(1) |
+| 33 | 125 | [Valid-Palindrome](./Easy/Valid-Palindrome/) | 🟢 Easy | Two Pointers | O(n) | O(1) |
 
 ## 🟡 Medium Problems
 
