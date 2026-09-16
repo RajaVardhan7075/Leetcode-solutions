@@ -59,6 +59,12 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 3 | 53 | [Maximum-Subarray](./Medium/Maximum-Subarray/) | 🟡 Medium | Array | O(n) | O(1) |
 | 4 | 167 | [Two-Sum-II-Input-Array-Is-Sorted](./Medium/Two-Sum-II-Input-Array-Is-Sorted/) | 🟡 Medium | Two Pointers | O(n) | O(1) |
 
+## 🔴 Hard Problems
+
+| Seq. | #  | Problem                                                  | Difficulty | Concept  | Time         | Space |
+| ---- | -- | -------------------------------------------------------- | ---------- | -------- | ------------ | ----- |
+| 1    | 41 | [First-Missing-Positive](./Hard/First-Missing-Positive/) | 🔴 Hard    | Hash Set | O(n) average | O(n)  |
+
 ## 🧩 Quest
 
 | Seq. | LeetCode | Problem | Concept | Time | Space |
