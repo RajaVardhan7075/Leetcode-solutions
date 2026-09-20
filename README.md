@@ -51,6 +51,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 33 | 125 | [Valid-Palindrome](./Easy/Valid-Palindrome/) | 🟢 Easy | Two Pointers | O(n) | O(1) |
 | 34 | 961 | [N-Repeated-Element-in-Size-2N-Array](./Easy/N-Repeated-Element-in-Size-2N-Array/) | 🟢 Easy | Hash Set | O(n) average | O(n) |
 | 35 | 414 | [Third-Maximum-Number](./Easy/Third-Maximum-Number/) | 🟢 Easy | Array | O(n) | O(1) |
+| 36 | 3498 | [Reverse-Degree-of-a-String](./Easy/Reverse-Degree-of-a-String/) | 🟢 Easy | String | O(n) | O(1) |
 
 ## 🟡 Medium Problems
 
