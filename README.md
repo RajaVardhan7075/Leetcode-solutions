@@ -53,6 +53,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 35 | 414 | [Third-Maximum-Number](./Easy/Third-Maximum-Number/) | 🟢 Easy | Array | O(n) | O(1) |
 | 36 | 3498 | [Reverse-Degree-of-a-String](./Easy/Reverse-Degree-of-a-String/) | 🟢 Easy | String | O(n) | O(1) |
 | 37 | 35 | [Search-Insert-Position](./Easy/Search-Insert-Position/) | 🟢 Easy | Binary Search | O(log n) | O(1) |
+| 38 | 557 | [Reverse-Words-in-a-String-III](./Easy/Reverse-Words-in-a-String-III/) | 🟢 Easy | String | O(n) | O(1) |
 
 ## 🟡 Medium Problems
 
