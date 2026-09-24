@@ -64,6 +64,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 | 3 | 53 | [Maximum-Subarray](./Medium/Maximum-Subarray/) | 🟡 Medium | Array | O(n) | O(1) |
 | 4 | 167 | [Two-Sum-II-Input-Array-Is-Sorted](./Medium/Two-Sum-II-Input-Array-Is-Sorted/) | 🟡 Medium | Two Pointers | O(n) | O(1) |
 | 5 | 11 | [Container-With-Most-Water](./Medium/Container-With-Most-Water/) | 🟡 Medium | Two Pointers | O(n) | O(1) |
+| 6 | 75 | [Sort Colors](.Medium/Sort-Colors/) | 🟡 Medium | Dutch National Flag | O(n) | O(1) |
 
 ## 🔴 Hard Problems
 
