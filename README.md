@@ -16,19 +16,19 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 
 | Difficulty                | Solved |
 | ------------------------- | -----: |
-| 🟢 Easy                   |     47 |
-| 🟡 Medium                 |     12 |
-| 🔴 Hard                   |      1 |
-| **Total Unique Problems** | **60** |
+| 🟢 Easy                   |     48 |
+| 🟡 Medium                 |     13 |
+| 🔴 Hard                   |     12 |
+| **Total Unique Problems** | **63** |
 
 ### Language Practice
 
 | Language                  | Implementations |
 | ------------------------- | --------------: |
-| C++                       |              60 |
-| Java                      |               6 |
+| C++                       |              63 |
+| Java                      |               7 |
 | Python                    |               0 |
-| **Total Implementations** |          **66** |
+| **Total Implementations** |          **70** |
 
 > **Unique Problems** counts each LeetCode problem only once, while **Implementations** counts solutions written in each language.
 
