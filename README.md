@@ -8,7 +8,7 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 
 * C++
 * Java
-* Python
+* Python3
 
 ## 📊 Progress
 
@@ -16,19 +16,19 @@ I'm using this repository to strengthen my DSA fundamentals, improve problem-sol
 
 | Difficulty                | Solved |
 | ------------------------- | -----: |
-| 🟢 Easy                   |     48 |
-| 🟡 Medium                 |     13 |
-| 🔴 Hard                   |     12 |
-| **Total Unique Problems** | **63** |
+| 🟢 Easy                   |     49 |
+| 🟡 Medium                 |     15 |
+| 🔴 Hard                   |      2 |
+| **Total Unique Problems** | **66** |
 
 ### Language Practice
 
 | Language                  | Implementations |
 | ------------------------- | --------------: |
-| C++                       |              63 |
-| Java                      |               7 |
-| Python                    |               0 |
-| **Total Implementations** |          **70** |
+| C++                       |              66 |
+| Java                      |               8 |
+| Python                    |               1 |
+| **Total Implementations** |          **75** |
 
 > **Unique Problems** counts each LeetCode problem only once, while **Implementations** counts solutions written in each language.
 
