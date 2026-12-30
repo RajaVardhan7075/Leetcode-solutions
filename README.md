@@ -1,56 +1,23 @@
-# DSA & LeetCode Solutions
+# LeetCode Solutions 🚀
 
-A collection of my Data Structures and Algorithms solutions from LeetCode, written in **C++, Java, and Python**.
+A collection of my coding solutions from **LeetCode**, implemented using C++, Java, Python, MySQL, and C.
 
-I'm using this repository to strengthen my DSA fundamentals, improve problem-solving skills, and practice writing clean and efficient solutions across multiple programming languages.
+This repository documents my continuous learning journey, focusing on improving problem-solving skills, writing efficient code, and strengthening programming fundamentals.
 
-## 💻 Languages
+## 🏆 Achievements
 
-* C++
-* Java
-* Python3
-
-## 📊 Progress
-
-### Problems Solved
-
-| Difficulty                | Solved |
-| ------------------------- | -----: |
-| 🟢 Easy                   |     58 |
-| 🟡 Medium                 |     23 |
-| 🔴 Hard                   |      3 |
-| **Total Unique Problems** | **84** |
-
-### Language Practice
-
-| Language                  | Implementations |
-| ------------------------- | --------------: |
-| C++                       |              84 |
-| Java                      |              15 |
-| Python                    |               3 |
-| **Total Implementations** |         **102** |
-
-> **Unique Problems** counts each LeetCode problem only once, while **Implementations** counts solutions written in each language.
-
-## 🧩 Concepts
-
-Currently practicing and improving:
-
-* Arrays
-* Strings
-* Hash Maps
-* Hash Sets
-* Two Pointers
-* Binary Search
-* Sorting
-* Dynamic Programming
-* Problem-Solving Techniques
+- LeetCode SQL 50 Badge
+- 50 Days Badge 2026
 
 ## 🎯 Goal
 
-To build strong DSA fundamentals, improve problem-solving ability, and become comfortable implementing DSA concepts in **C++, Java, and Python**.
+To become a better problem solver, strengthen programming fundamentals, and prepare for real-world software engineering challenges.
+
+## 🔗 Profiles
+
+- [LeetCode](https://leetcode.com/u/Bobbadi_RajaVardhan/)
+- [GitHub](https://github.com/RajaVardhan7075)
 
 ---
 
-**Platform:** LeetCode
-**Languages:** C++ • Java • Python
+⭐ Learning, practising, and improving one problem at a time.
